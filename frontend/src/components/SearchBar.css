@@ -1,0 +1,43 @@
+/* Centered rounded search bar */
+.search-bar-wrap {
+  background: #f8fafb;
+  padding: 18px 24px;
+  border-bottom: 1px solid #eef2f4;
+}
+.search-bar-container {
+  max-width: 900px;
+  margin: 0 auto;
+  position: relative;
+}
+.search-bar {
+  display: flex;
+  align-items: center;
+  background: #fff;
+  border-radius: 30px;
+  padding: 10px 16px;
+  border: 1px solid #d6dbe0;
+}
+.search-bar input {
+  flex: 1;
+  border: none;
+  outline: none;
+  padding: 10px 12px;
+  font-size: 16px;
+}
+.search-bar img {
+  width: 20px;
+  height: 20px;
+  margin-left: 12px;
+  cursor: pointer;
+}
+.search-bar .search-icon {
+  margin-left: 8px;
+}
+.search-bar .clear-icon {
+  margin-left: 12px;
+}
+
+@media (max-width: 600px) {
+  .search-bar-container { padding: 0 12px; }
+  .search-bar { padding: 8px 12px; }
+}

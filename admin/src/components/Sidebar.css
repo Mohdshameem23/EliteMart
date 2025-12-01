@@ -1,0 +1,39 @@
+/* Admin sidebar styles */
+.admin-sidebar{
+  width:260px;
+  padding:28px 18px;
+  border-right:1px solid #ececec;
+  background:#fafafa;
+  height:calc(100vh - 64px); /* subtract navbar height if present */
+  box-sizing:border-box;
+}
+
+.admin-sidebar-nav{display:flex;flex-direction:column;gap:14px}
+
+.nav-item {
+  display:flex;
+  align-items:center;
+  gap:12px;
+  width: 100%;
+  padding:12px 14px;
+  border-radius:8px;
+  border:1px solid #e6e9ee;
+  background:#fff;
+  cursor:pointer;
+  text-align:left;
+  color:#111827;
+  font-size:15px;
+}
+
+.nav-item.active{
+  background:#fde8ef; /* soft pink */
+  border-color:#f3c9d9;
+}
+
+.nav-item .nav-icon{display:inline-flex;align-items:center;justify-content:center;width:25px;height:25px;border-radius:6px;background:#fff}
+
+.nav-item:hover{box-shadow:0 6px 12px rgba(10,10,10,0.04);transform:translateY(-1px)}
+
+.nav-label{font-weight:500}
+
+@media(max-width:900px){.admin-sidebar{width:80px;padding:18px}.nav-label{display:none}.nav-item{justify-content:center}}

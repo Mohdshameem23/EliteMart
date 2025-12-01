@@ -1,0 +1,37 @@
+/* About page styles */
+.about-page{
+  padding:40px 60px;
+  font-family: 'Poppins', sans-serif;
+  color:#374151;
+}
+.about-header{
+  text-align:center;
+  margin-bottom:30px;
+  color:#6b7280;
+}
+.about-header h2{
+  font-size:18px;
+  letter-spacing:2px;
+}
+.about-hero{
+  display:flex;
+  gap:40px;
+  align-items:flex-start;
+}
+.about-hero .left{
+  flex:0 0 380px;
+}
+.about-hero img{width:100%;border-radius:6px}
+.about-hero .right{flex:1}
+.about-hero p{line-height:1.7;color:#4b5563}
+.about-mission{margin-top:16px}
+.choose-row{margin-top:36px;display:flex;gap:20px}
+.choose-card{flex:1;background:#fff;border:1px solid #e5e7eb;padding:24px;border-radius:6px}
+.choose-card h4{font-size:14px;margin-bottom:8px}
+.choose-card p{font-size:13px;color:#6b7280}
+
+@media(max-width:900px){
+  .about-hero{flex-direction:column}
+  .about-page{padding:20px}
+  .choose-row{flex-direction:column}
+}

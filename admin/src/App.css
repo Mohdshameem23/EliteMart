@@ -1,0 +1,144 @@
+/* ===== Root layout ===== */
+.admin-root {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  background-color: #fafafa;
+  font-family: "Inter", sans-serif;
+ /* Add padding for fixed navbar */
+}
+
+/* ===== Main Area ===== */
+.admin-main {
+  display: flex;
+  flex: 1;
+  margin-top: 64px; /* space for navbar */
+  min-height: calc(100vh - 64px);
+}
+
+/* ===== Sidebar ===== */
+.sidebar {
+  width: 240px;
+  flex-shrink: 0;
+  height: 100%;
+  background: #fff;
+  border-right: 1px solid #e6e9ee;
+  padding: 20px;
+  box-sizing: border-box;
+  position: relative; /* relative so it doesn’t overlap content */
+  overflow-y: auto;
+}
+
+.sidebar a {
+  display: block;
+  padding: 10px 12px;
+  margin-bottom: 8px;
+  text-decoration: none;
+  color: #374151;
+  border-radius: 6px;
+  font-weight: 500;
+  transition: all 0.2s ease;
+}
+
+.sidebar a:hover,
+.sidebar a.active {
+  background: #f2f4f7;
+  color: #000;
+}
+
+/* ===== Admin Content ===== */
+.admin-content {
+  flex: 1;
+  padding-left:  60px;
+  box-sizing: border-box;
+  min-height: calc(100vh - 64px);
+  overflow-y: auto;
+  background-color: #fafafa;
+  margin-top: 0; /* Remove margin since we added padding to admin-root */
+}
+
+/* ===== Add Page Specific ===== */
+.admin-add-page {
+  margin: 0;
+  padding: 0;
+}
+
+/* ===== Forms ===== */
+select,
+input,
+textarea {
+  border: 1px solid #c2c2c2;
+  border-radius: 4px;
+  outline-color: #c586a5;
+  padding: 10px;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+/* ===== Upload boxes / Add page ===== */
+.upload-row {
+  display: flex;
+  gap: 18px;
+  margin-bottom: 26px;
+}
+
+.upload-box {
+  width: 96px;
+  height: 96px;
+  border: 2px dashed #e6e9ee;
+  border-radius: 6px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background: #fff;
+  color: #9aa0a6;
+  font-size: 13px;
+  cursor: pointer;
+}
+
+.upload-box .upload-text {
+  font-size: 13px;
+  margin-top: 8px;
+}
+
+.size-btn {
+  border: 1px solid #e6e9ee;
+  background: #edf2f7;
+  padding: 8px 12px;
+  border-radius: 4px;
+  cursor: pointer;
+  min-width: 36px;
+  margin-right: 6px;
+}
+
+.size-btn.active {
+  background: #f8e6ef;
+  border-color: #f4c6d8;
+}
+
+.add-btn {
+  background: #000;
+  color: #fff;
+  padding: 14px 26px;
+  border: none;
+  border-radius: 2px;
+  cursor: pointer;
+  letter-spacing: 1px;
+}
+
+/* ===== Responsive ===== */
+@media (max-width: 900px) {
+  .sidebar {
+    display: none; /* hide sidebar */
+  }
+
+  .admin-content {
+    margin-left: 0;
+    padding: 20px;
+  }
+
+  .upload-row {
+    flex-direction: column;
+  }
+}

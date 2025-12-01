@@ -1,0 +1,163 @@
+/* ================================
+   Admin Product List Styles
+   ================================ */
+
+.admin-list {
+  padding: 20px;
+}
+
+.admin-list h2 {
+  margin-bottom: 20px;
+  font-size: 24px;
+  font-weight: 500;
+}
+
+/* ===== Product List Container ===== */
+.product-list {
+  background: #fff;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+}
+
+/* ===== Table Header & Row ===== */
+.list-header,
+.list-row {
+  display: grid;
+  grid-template-columns: 300px 2fr 1.2fr 1.2fr 100px;
+  align-items: center;
+  column-gap: 20px; /* ✅ Add space between columns */
+}
+
+/* ===== Header ===== */
+.list-header {
+  padding: 10px 15px;
+  background: #f8f9fa;
+  border-bottom: 1px solid #dee2e6;
+  font-weight: 600;
+  text-transform: uppercase;
+  font-size: 14px;
+  color: #333;
+}
+
+/* ===== Each Row ===== */
+.list-row {
+  padding: 15px;
+  border-bottom: 1px solid #dee2e6;
+  transition: background 0.2s ease;
+}
+
+.list-row:last-child {
+  border-bottom: none;
+}
+
+/* Hover effect for rows */
+.list-row:hover {
+  background-color: #f9f9f9;
+}
+
+/* ===== Product Image ===== */
+.product-thumb {
+  width: 60px;
+  height: 60px;
+  object-fit: cover;
+  border-radius: 4px;
+  border: 1px solid #eee;
+}
+
+/* ===== Delete Button ===== */
+.delete-btn {
+  color: gray;
+  border: none;
+  background: transparent;
+  border-radius: 4px;
+  width: 32px;
+  height: 32px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 18px;
+  transition: all 0.2s ease;
+}
+
+.delete-btn:hover {
+  background-color: #f1f1f1;
+  color: red;
+}
+
+/* ===== No Products Message ===== */
+.no-products {
+  text-align: center;
+  padding: 20px;
+  color: #666;
+  font-style: italic;
+}
+
+/* ===== Tablet Responsive ===== */
+@media (max-width: 900px) {
+  .list-header,
+  .list-row {
+    grid-template-columns: 200px 1.5fr 1fr 1fr 60px; /* ✅ balanced smaller layout */
+    font-size: 14px;
+  }
+
+  .product-thumb {
+    width: 50px;
+    height: 50px;
+  }
+}
+
+/* ===== Mobile View (Stacked Layout) ===== */
+@media (max-width: 600px) {
+  .list-header {
+    display: none; /* hide header on small screens */
+  }
+
+  .list-row {
+    grid-template-columns: 80px 1fr;
+    grid-template-rows: auto auto;
+    row-gap: 6px;
+    padding: 10px;
+    border-bottom: 1px solid #eee;
+  }
+
+  /* Make info stack neatly */
+  .col-name {
+    font-weight: 600;
+  }
+
+  .col-category,
+  .col-price {
+    display: inline-block;
+    font-size: 13px;
+    color: #666;
+    margin-right: 10px;
+  }
+
+  .col-action {
+    justify-self: end;
+  }
+
+  .delete-btn {
+    width: 28px;
+    height: 28px;
+    font-size: 16px;
+  }
+}
+
+/* ===== Fade-in Animation ===== */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.list-row {
+  animation: fadeIn 0.3s ease;
+}
